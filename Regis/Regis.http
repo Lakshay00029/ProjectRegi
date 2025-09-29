@@ -1,0 +1,6 @@
+@Regis_HostAddress = http://localhost:5277
+
+GET {{Regis_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
